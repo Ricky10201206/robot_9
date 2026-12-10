@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/Icons">
+        <file>icons/green_light.png</file>
+        <file>icons/grey_light.png</file>
+    </qresource>
+</RCC>
