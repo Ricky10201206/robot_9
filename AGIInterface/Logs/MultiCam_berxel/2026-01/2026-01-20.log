@@ -1,0 +1,84 @@
+[2026-01-20 17:10:25.385] [info] eye: opening device with 640 x 400 ...
+[2026-01-20 17:10:25.638] [info] eye: color: 640 x 400, depth: 640 x 400
+[2026-01-20 17:10:25.638] [info] eye: start stream: color, depth.
+[2026-01-20 17:10:25.956] [info] eye: get parameters.
+[2026-01-20 17:10:25.956] [info] eye: send parameters to mqtt publisher.
+[2026-01-20 17:10:25.956] [info] eye: starting capture thread.
+[2026-01-20 17:10:30.112] [info] eye: stopping capture thread.
+[2026-01-20 17:10:30.113] [info] eye: capture thread stopped.
+[2026-01-20 17:10:30.113] [info] eye: stopping stream: color, depth.
+[2026-01-20 17:10:30.547] [info] eye: closing device.
+
+[2026-01-20 17:10:30.576] [info] eye: total=118 valid=114 
+[2026-01-20 17:10:46.969] [info] eye: opening device with 640 x 400 ...
+[2026-01-20 17:10:47.222] [info] eye: color: 640 x 400, depth: 640 x 400
+[2026-01-20 17:10:47.222] [info] eye: start stream: color, depth.
+[2026-01-20 17:10:47.540] [info] eye: get parameters.
+[2026-01-20 17:10:47.540] [info] eye: send parameters to mqtt publisher.
+[2026-01-20 17:10:49.072] [info] chest: opening device with 640 x 400 ...
+[2026-01-20 17:10:49.325] [info] chest: color: 640 x 400, depth: 640 x 400
+[2026-01-20 17:10:49.325] [info] chest: start stream: color, depth.
+[2026-01-20 17:10:49.642] [info] chest: get parameters.
+[2026-01-20 17:10:49.642] [info] chest: send parameters to mqtt publisher.
+[2026-01-20 17:10:58.880] [info] eye: starting capture thread.
+[2026-01-20 17:10:58.880] [info] chest: starting capture thread.
+[2026-01-20 17:13:33.851] [info] eye: stopping capture thread.
+[2026-01-20 17:13:33.856] [info] eye: capture thread stopped.
+[2026-01-20 17:13:33.857] [info] eye: stopping stream: color, depth.
+[2026-01-20 17:13:34.310] [info] eye: closing device.
+
+[2026-01-20 17:13:34.339] [info] eye: total=4644 valid=4643 
+[2026-01-20 17:13:34.339] [info] chest: stopping capture thread.
+[2026-01-20 17:13:34.346] [info] chest: capture thread stopped.
+[2026-01-20 17:13:34.346] [info] chest: stopping stream: color, depth.
+[2026-01-20 17:13:34.760] [info] chest: closing device.
+
+[2026-01-20 17:13:34.789] [info] chest: total=4654 valid=4650 
+[2026-01-20 17:14:01.226] [info] eye: opening device with 640 x 400 ...
+[2026-01-20 17:14:01.479] [info] eye: color: 640 x 400, depth: 640 x 400
+[2026-01-20 17:14:01.479] [info] eye: start stream: color, depth.
+[2026-01-20 17:14:01.792] [info] eye: get parameters.
+[2026-01-20 17:14:01.792] [info] eye: send parameters to mqtt publisher.
+[2026-01-20 17:14:03.329] [info] chest: opening device with 640 x 400 ...
+[2026-01-20 17:14:03.582] [info] chest: color: 640 x 400, depth: 640 x 400
+[2026-01-20 17:14:03.582] [info] chest: start stream: color, depth.
+[2026-01-20 17:14:03.895] [info] chest: get parameters.
+[2026-01-20 17:14:03.895] [info] chest: send parameters to mqtt publisher.
+[2026-01-20 17:14:15.239] [info] chest: starting capture thread.
+[2026-01-20 17:14:15.239] [info] eye: starting capture thread.
+[2026-01-20 17:15:19.071] [info] eye: stopping capture thread.
+[2026-01-20 17:15:19.083] [info] eye: capture thread stopped.
+[2026-01-20 17:15:19.083] [info] eye: stopping stream: color, depth.
+[2026-01-20 17:15:19.533] [info] eye: closing device.
+
+[2026-01-20 17:15:19.562] [info] eye: total=1915 valid=1915 
+[2026-01-20 17:15:19.562] [info] chest: stopping capture thread.
+[2026-01-20 17:15:19.567] [info] chest: capture thread stopped.
+[2026-01-20 17:15:19.567] [info] chest: stopping stream: color, depth.
+[2026-01-20 17:15:19.978] [info] chest: closing device.
+
+[2026-01-20 17:15:20.007] [info] chest: total=1927 valid=1926 
+[2026-01-20 17:16:51.217] [info] eye: opening device with 640 x 400 ...
+[2026-01-20 17:16:51.470] [info] eye: color: 640 x 400, depth: 640 x 400
+[2026-01-20 17:16:51.470] [info] eye: start stream: color, depth.
+[2026-01-20 17:16:51.783] [info] eye: get parameters.
+[2026-01-20 17:16:51.783] [info] eye: send parameters to mqtt publisher.
+[2026-01-20 17:16:53.320] [info] chest: opening device with 640 x 400 ...
+[2026-01-20 17:16:53.573] [info] chest: color: 640 x 400, depth: 640 x 400
+[2026-01-20 17:16:53.573] [info] chest: start stream: color, depth.
+[2026-01-20 17:16:53.885] [info] chest: get parameters.
+[2026-01-20 17:16:53.885] [info] chest: send parameters to mqtt publisher.
+[2026-01-20 17:17:09.438] [info] eye: starting capture thread.
+[2026-01-20 17:17:09.438] [info] chest: starting capture thread.
+[2026-01-20 17:17:34.198] [info] eye: stopping capture thread.
+[2026-01-20 17:17:34.208] [info] eye: capture thread stopped.
+[2026-01-20 17:17:34.208] [info] eye: stopping stream: color, depth.
+[2026-01-20 17:17:34.628] [info] eye: closing device.
+
+[2026-01-20 17:17:34.658] [info] eye: total=744 valid=744 
+[2026-01-20 17:17:34.658] [info] chest: stopping capture thread.
+[2026-01-20 17:17:34.667] [info] chest: capture thread stopped.
+[2026-01-20 17:17:34.668] [info] chest: stopping stream: color, depth.
+[2026-01-20 17:17:35.055] [info] chest: closing device.
+
+[2026-01-20 17:17:35.084] [info] chest: total=755 valid=754 

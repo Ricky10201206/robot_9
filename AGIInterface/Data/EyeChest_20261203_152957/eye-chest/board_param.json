@@ -1,0 +1,7 @@
+{
+    "board_param": {
+        "grid_size": 0.08425,
+        "inner_corner_cols": 9,
+        "inner_corner_rows": 6
+    }
+}

@@ -1,0 +1,90 @@
+# JointDriver configuration example
+
+robots:
+  - name: "body_flex"
+    type: "BODY_3"
+    dof: 3
+    use_cartesian: true
+    joints_motor: [0, 1, 2] # index
+    min_joints: [-63, -2, -107] # degree
+    max_joints: [36, 136, 65]   # degree
+    max_vels_joint: [0.9, 0.9, 0.9] # rad/s
+    max_accs_joint: [0.5, 0.5, 0.5] # rad/s²
+    # x, y, z, rx, ry, rz
+    max_vels_pose: [0.5, 0.5, 0.5, 1.0, 1.0, 1.0] # m/s   | rad/s
+    max_accs_pose: [0.5, 0.5, 0.5, 1.0, 1.0, 1.0] # m/s^2 | rad/s^2
+    home_joint: [0.0, 0.0, 0.0] # degree
+    # bus info
+    motors_type: ["LVDI", "LVDI", "LVDI"]
+    encoder_resolutions: [20, 20, 20]
+    reduction_ratios: [101, 101, 101]
+    joints_direction: [-1, 1, 1]
+    joints_offset: [0.0, 0.0, 0.0] # degree
+    # DH parameters (for Cartesian motion)
+    dh:
+      a: [0, 0.36, 0.35]
+      alpha: [0, 0, 0]
+      d: [0, 0, 0]
+      theta: [0, 0, 0]
+
+  - name: "body_twist"
+    type: "JOINT"
+    dof: 1
+    use_cartesian: false
+    joints_motor: [3]
+    min_joints: [-180] # degree
+    max_joints: [90]  # degree
+    max_vels_joint: [0.9] # rad/s
+    max_accs_joint: [0.5] # rad/s²
+    home_joint: [0.0] # degree
+    # bus info
+    motors_type: ["LVDI"]
+    encoder_resolutions: [20]
+    reduction_ratios: [101]
+    joints_direction: [1]
+    joints_offset: [0.0] # degree
+
+  # - name: "head"
+  #   type: "HEAD"
+  #   dof: 2
+  #   use_cartesian: false
+  #   joints_motor: [4, 5]
+  #   min_joints: [-40, -20] # degree
+  #   max_joints: [40, 20]   # degree
+  #   max_vels_joint: [0.9, 0.9] # rad/s
+  #   max_accs_joint: [0.5, 0.5] # rad/s²
+  #   home_joint: [0.0, 0.0] # degree
+  #   # bus info
+  #   motors_type: ["TAIHU", "TAIHU"]
+  #   encoder_resolutions: [18, 18]
+  #   reduction_ratios: [1, 1]
+  #   joints_direction: [1, 1]
+  #   joints_offset: [0.0, 0.0] # degree
+
+communication:
+  type: "ec" # ec, can, sim
+
+  ec:
+    master_index: 0
+    cycle_time_ns: 4000000 # 250Hz
+    shift_time_ns: 0
+    eni_file: ""
+    rt_priority: 90
+    rt_affinity: 1
+    trajectory_queue_size: 4096
+
+  sim:
+    dof: 5
+    cycle_time_ns: 4000000 # 250Hz
+    use_cur_joint: true
+    cur_joint: [45.0, -91.0, 45.0, 10.0, 20.0]
+
+  # CAN configuration (if type: can)
+  # can:
+  #   device_index: 0
+  #   can_index: 0
+  #   joint_to_motor:
+  #     0: 0x01
+  #     1: 0x02
+  #     2: 0x03
+

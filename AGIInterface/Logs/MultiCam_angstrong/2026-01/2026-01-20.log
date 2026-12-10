@@ -1,0 +1,99 @@
+[2026-01-20 17:10:51.495] [info] Create camera handle successfully.
+[2026-01-20 17:10:51.623] [info] Bfront: open camera successfully.
+[2026-01-20 17:10:51.624] [info] Bfront: set module timestamp successfully.
+[2026-01-20 17:10:51.624] [info] Bfront: register stream callback successfully.
+[2026-01-20 17:10:51.632] [info] Bfront: start streaming successfully.
+[2026-01-20 17:10:53.480] [info] Create camera handle successfully.
+[2026-01-20 17:10:53.480] [error] Unsupported port number: 2.4.4!
+
+[2026-01-20 17:10:53.480] [info] Bfront: get camera parameters successfully.
+[2026-01-20 17:10:53.480] [info] Bfront: send parameters to mqtt publisher.
+[2026-01-20 17:10:55.327] [info] Create camera handle successfully.
+[2026-01-20 17:10:55.327] [error] Unsupported port number: 2.3.1!
+
+[2026-01-20 17:10:57.175] [info] Create camera handle successfully.
+[2026-01-20 17:10:57.175] [error] Unsupported port number: 2.3.5!
+
+[2026-01-20 17:10:57.175] [info] Start Listening ...
+[2026-01-20 17:10:58.880] [info] Get all cameras parameters. 0
+[2026-01-20 17:13:33.215] [info] Closing cameras ...
+[2026-01-20 17:13:33.851] [info] Stopping listener ...
+[2026-01-20 17:13:33.851] [info] De-init ...
+
+[2026-01-20 17:14:05.751] [info] Create camera handle successfully.
+[2026-01-20 17:14:05.909] [info] Bfront: open camera successfully.
+[2026-01-20 17:14:05.910] [info] Bfront: set module timestamp successfully.
+[2026-01-20 17:14:05.910] [info] Bfront: register stream callback successfully.
+[2026-01-20 17:14:05.918] [info] Bfront: start streaming successfully.
+[2026-01-20 17:14:07.765] [info] Create camera handle successfully.
+[2026-01-20 17:14:07.765] [info] Bfront: get camera parameters successfully.
+[2026-01-20 17:14:07.765] [info] Bfront: send parameters to mqtt publisher.
+[2026-01-20 17:14:07.914] [info] Bback: open camera successfully.
+[2026-01-20 17:14:07.915] [info] Bback: set module timestamp successfully.
+[2026-01-20 17:14:07.915] [info] Bback: register stream callback successfully.
+[2026-01-20 17:14:07.923] [info] Bback: start streaming successfully.
+[2026-01-20 17:14:09.777] [info] Create camera handle successfully.
+[2026-01-20 17:14:09.777] [error] Unsupported port number: 2.3.1!
+
+[2026-01-20 17:14:09.777] [info] Bback: get camera parameters successfully.
+[2026-01-20 17:14:09.777] [info] Bback: send parameters to mqtt publisher.
+[2026-01-20 17:14:11.630] [info] Create camera handle successfully.
+[2026-01-20 17:14:11.630] [error] Unsupported port number: 2.3.5!
+
+[2026-01-20 17:14:11.630] [info] Start Listening ...
+[2026-01-20 17:14:15.239] [info] Get all cameras parameters. 0
+[2026-01-20 17:15:18.348] [info] Closing cameras ...
+[2026-01-20 17:15:19.071] [info] Stopping listener ...
+[2026-01-20 17:15:19.071] [info] De-init ...
+
+[2026-01-20 17:16:55.742] [info] Create camera handle successfully.
+[2026-01-20 17:16:55.890] [info] Bfront: open camera successfully.
+[2026-01-20 17:16:55.894] [info] Bfront: set module timestamp successfully.
+[2026-01-20 17:16:55.894] [info] Bfront: register stream callback successfully.
+[2026-01-20 17:16:55.903] [info] Bfront: start streaming successfully.
+[2026-01-20 17:16:57.759] [info] Create camera handle successfully.
+[2026-01-20 17:16:57.759] [info] Bfront: get camera parameters successfully.
+[2026-01-20 17:16:57.759] [info] Bfront: send parameters to mqtt publisher.
+[2026-01-20 17:16:57.920] [info] Bright: open camera successfully.
+[2026-01-20 17:16:57.921] [info] Bright: set module timestamp successfully.
+[2026-01-20 17:16:57.921] [info] Bright: register stream callback successfully.
+[2026-01-20 17:16:57.929] [info] Bright: start streaming successfully.
+[2026-01-20 17:16:59.777] [info] Create camera handle successfully.
+[2026-01-20 17:16:59.777] [info] Bright: get camera parameters successfully.
+[2026-01-20 17:16:59.777] [info] Bright: send parameters to mqtt publisher.
+[2026-01-20 17:16:59.873] [info] Bback: open camera successfully.
+[2026-01-20 17:16:59.874] [info] Bback: set module timestamp successfully.
+[2026-01-20 17:16:59.874] [info] Bback: register stream callback successfully.
+[2026-01-20 17:16:59.883] [info] Bback: start streaming successfully.
+[2026-01-20 17:17:01.732] [info] Create camera handle successfully.
+[2026-01-20 17:17:01.732] [info] Bback: get camera parameters successfully.
+[2026-01-20 17:17:01.732] [info] Bback: send parameters to mqtt publisher.
+[2026-01-20 17:17:01.833] [info] Bleft: open camera successfully.
+[2026-01-20 17:17:01.833] [info] Bleft: set module timestamp successfully.
+[2026-01-20 17:17:01.833] [info] Bleft: register stream callback successfully.
+[2026-01-20 17:17:01.843] [info] Bleft: start streaming successfully.
+[2026-01-20 17:17:01.843] [info] Start Listening ...
+[2026-01-20 17:17:03.161] [info] Bleft: get camera parameters successfully.
+[2026-01-20 17:17:03.161] [info] Bleft: send parameters to mqtt publisher.
+[2026-01-20 17:17:09.438] [info] Get all cameras parameters. 0
+[2026-01-20 17:17:32.131] [info] Closing cameras ...
+[2026-01-20 17:17:34.198] [info] Stopping listener ...
+[2026-01-20 17:17:34.198] [info] De-init ...
+
+[2026-01-20 20:57:10.555] [info] Create camera handle successfully.
+[2026-01-20 20:57:10.642] [info] Bfront: open camera successfully.
+[2026-01-20 20:57:10.643] [info] Bfront: set module timestamp successfully.
+[2026-01-20 20:57:10.643] [info] Bfront: register stream callback successfully.
+[2026-01-20 20:57:10.653] [info] Bfront: start streaming successfully.
+[2026-01-20 20:57:12.507] [info] Create camera handle successfully.
+[2026-01-20 20:57:12.507] [info] Bfront: get camera parameters successfully.
+[2026-01-20 20:57:12.507] [info] Bfront: send parameters to mqtt publisher.
+[2026-01-20 20:57:12.662] [info] Bright: open camera successfully.
+[2026-01-20 20:57:12.663] [info] Bright: set module timestamp successfully.
+[2026-01-20 20:57:12.663] [info] Bright: register stream callback successfully.
+[2026-01-20 20:57:12.673] [info] Bright: start streaming successfully.
+[2026-01-20 20:57:14.526] [info] Create camera handle successfully.
+[2026-01-20 20:57:14.526] [info] Bright: get camera parameters successfully.
+[2026-01-20 20:57:14.526] [info] Bright: send parameters to mqtt publisher.
+[2026-01-20 20:57:14.534] [error] Bback: failed to open camera, error: -82!
+

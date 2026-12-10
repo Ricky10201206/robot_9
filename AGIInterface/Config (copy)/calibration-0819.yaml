@@ -1,0 +1,201 @@
+RobotBody:
+  fixed_head: true
+  fold: true
+  calf_length: 0.380
+  thigh_length: 0.350
+BaseFront2Base:
+  translation:
+    x: 0.36
+    y: 0.01
+    z: 0.16
+  quaternion:
+    qw: 0.5
+    qx: -0.5
+    qy: 0.5
+    qz: -0.5
+  euler_degree:
+    yaw: -90.5
+    pitch: -2.5
+    roll: -92.3014
+BaseFront2WaistLift:
+  translation:
+    x: 0.247531
+    y: 0.0251185
+    z: -0.288549
+  quaternion:
+    qw: 0.48304616178099624
+    qx: -0.5143631748814234
+    qy: 0.5187319749532426
+    qz: -0.4827153074801529
+  euler_degree:
+    yaw: -89.869
+    pitch: -0.117442
+    roll: -89.4449
+Chest2WaistPitch:
+  translation:
+    x: 0.100697
+    y: 0
+    z: 0.079575
+  quaternion:
+    qw: 0.49427122149211555
+    qx: -0.5047950178351777
+    qy: 0.4980193853717913
+    qz: -0.5028465385854594
+  euler_degree:
+    yaw: -90.5495
+    pitch: -0.0799415
+    roll: -89.9235
+BaseLeft2BaseFront:
+  translation:
+    x: -0.242
+    y: -0.210
+    z: -0.360
+  quaternion:
+    qw: 0
+    qx: 0
+    qy: 0
+    qz: 0
+  euler_degree:
+    yaw: 0
+    pitch: -90.0
+    roll: 0
+BaseRight2BaseFront:
+  translation:
+    x: 0.282
+    y: -0.210
+    z: -0.320
+  quaternion:
+    qw: 0
+    qx: 0
+    qy: 0
+    qz: 0
+  euler_degree:
+    yaw: 0
+    pitch: 90.0
+    roll: 0
+BaseBack2BaseFront:
+  translation:
+    x: 0.040
+    y: -0.170
+    z: -0.680
+  quaternion:
+    qw: 0
+    qx: 0
+    qy: 0
+    qz: 0
+  euler_degree:
+    yaw: 0
+    pitch: 180.0
+    roll: 0
+BaseBack2BaseLeft:
+  translation:
+    x: 0
+    y: 0
+    z: 0
+  quaternion:
+    qw: 0
+    qx: 0
+    qy: 0
+    qz: 0
+  euler_degree:
+    yaw: 0
+    pitch: 0
+    roll: 0
+BaseBack2BaseRight:
+  translation:
+    x: 0
+    y: 0
+    z: 0
+  quaternion:
+    qw: 0
+    qx: 0
+    qy: 0
+    qz: 0
+  euler_degree:
+    yaw: 0
+    pitch: 0
+    roll: 0
+Eye2Head:
+  translation:
+    x: -0.00990614
+    y: -0.533381
+    z: 0.00683529
+  quaternion:
+    qw: 0.8880533893587238
+    qx: -0.3780485587811292
+    qy: 0.13772289322425937
+    qz: 0.2224249750678493
+  euler_degree:
+    yaw: -0.320426
+    pitch: 0.45
+    roll: -29.4763
+Eye2ArmLeft:
+  translation:
+    x: 0.08258484959741065
+    y: -0.30905230796687944
+    z: -0.04569099011417476
+  quaternion:
+    qw: 0.6902273051944002
+    qx: -0.15713332618268686
+    qy: 0.692276601979826
+    qz: 0.14017307629536846
+  euler_degree:
+    yaw: -84.75303896834194
+    pitch: 88.61570766546151
+    roll: -109.02619148809467
+Eye2ArmRight:
+  translation:
+    x: 0.08246579998758088
+    y: 0.3099486216280651
+    z: -0.06383499961311241
+  quaternion:
+    qw: 0.15478723860934443
+    qx: 0.6876700998649744
+    qy: -0.14760231513271865
+    qz: 0.6938042238865744
+  euler_degree:
+    yaw: 118.1423342283457
+    pitch: -89.23449780632072
+    roll: 37.16428919159592
+Chest2ArmLeft:
+  translation:
+    x: 0.299665
+    y: 0.004646
+    z: -0.279654
+  quaternion:
+    qw: -0.48314884857927393
+    qx: 0.52355359267850832
+    qy: -0.51315741989595198
+    qz: 0.47867346711059527
+  euler_degree:
+    yaw: -90.2325
+    pitch: -1.60706
+    roll: -93.9648
+Chest2ArmRight:
+  translation:
+    x: 0.3111589
+    y: 0.015478
+    z: -0.277923
+  quaternion:
+    qw: 0.48292577384660967
+    qx: -0.51824792876540793
+    qy: 0.52067934518644698
+    qz: -0.47654464720656636
+  euler_degree:
+    yaw: -89.3148
+    pitch: 0.0891473
+    roll: -93.7573
+Chest2Neck:
+  translation:
+    x: 0
+    y: 0
+    z: 0
+  quaternion:
+    qw: 1
+    qx: 0
+    qy: 0
+    qz: 0
+  euler_degree:
+    yaw: 0
+    pitch: 0
+    roll: 0

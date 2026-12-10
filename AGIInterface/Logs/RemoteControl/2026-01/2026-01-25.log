@@ -1,0 +1,6 @@
+[2026-01-25 08:35:24.162] [info] Reading config from: /home/niic/Programs/AGIInterface/Config/config.ini.
+[2026-01-25 08:35:24.162] [info] Get parameters complete.
+[2026-01-25 08:39:40.253] [warning] Caught signal 15, stopping all threads...
+[2026-01-25 10:00:55.407] [info] Reading config from: /home/niic/Programs/AGIInterface/Config/config.ini.
+[2026-01-25 10:00:55.408] [info] Get parameters complete.
+[2026-01-25 15:09:00.545] [warning] Caught signal 15, stopping all threads...

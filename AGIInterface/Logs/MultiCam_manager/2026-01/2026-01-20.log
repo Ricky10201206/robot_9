@@ -1,0 +1,102 @@
+[2026-01-20 17:10:23.571] [info] Reading config from: /home/niic/Programs/AGIInterface/Config/config.ini.
+[2026-01-20 17:10:23.572] [info] Using mqtt to publish.
+[2026-01-20 17:10:23.572] [error] ['Basic'] has no use_ts!
+[2026-01-20 17:10:23.572] [info] Not using cameras timestamp.
+[2026-01-20 17:10:23.572] [error] ['Basic'] has no multi_test!
+[2026-01-20 17:10:23.572] [info] Not in testing mode.
+[2026-01-20 17:10:23.572] [info] Load yaml from: /home/niic/Programs/AGIInterface/Config/calibration.yaml!
+[2026-01-20 17:10:23.573] [error] Camera 'ArmLeftCamera2Grip' pose not found!
+[2026-01-20 17:10:23.573] [error] Camera 'ArmRightCamera2Grip' pose not found!
+[2026-01-20 17:10:23.573] [error] Camera 'BaseFront2Base' pose not found!
+[2026-01-20 17:10:23.573] [info] Loaded camera poses.
+[2026-01-20 17:10:23.573] [info] Get parameters complete.
+[2026-01-20 17:10:25.956] [info] All cameras opened successfully.
+[2026-01-20 17:10:25.956] [info] Multicamera synchronized started.
+[2026-01-20 17:10:30.577] [info] Stoping mqtt publishers ...
+[2026-01-20 17:10:31.457] [info] Destroy berxel context.
+[2026-01-20 17:10:31.557] [info] Multicamera stopped.
+
+[2026-01-20 17:10:45.156] [info] Reading config from: /home/niic/Programs/AGIInterface/Config/config.ini.
+[2026-01-20 17:10:45.156] [info] Using mqtt to publish.
+[2026-01-20 17:10:45.156] [error] ['Basic'] has no use_ts!
+[2026-01-20 17:10:45.156] [info] Not using cameras timestamp.
+[2026-01-20 17:10:45.156] [error] ['Basic'] has no multi_test!
+[2026-01-20 17:10:45.156] [info] Not in testing mode.
+[2026-01-20 17:10:45.157] [info] Load yaml from: /home/niic/Programs/AGIInterface/Config/calibration.yaml!
+[2026-01-20 17:10:45.157] [error] Camera 'ArmLeftCamera2Grip' pose not found!
+[2026-01-20 17:10:45.157] [error] Camera 'ArmRightCamera2Grip' pose not found!
+[2026-01-20 17:10:45.157] [error] Camera 'BaseFront2Base' pose not found!
+[2026-01-20 17:10:45.158] [info] Loaded camera poses.
+[2026-01-20 17:10:45.158] [info] Get parameters complete.
+[2026-01-20 17:10:58.880] [info] Anstrong cameras open succeed!
+[2026-01-20 17:10:58.880] [info] All cameras opened successfully.
+[2026-01-20 17:10:58.880] [info] Multicamera synchronized started.
+[2026-01-20 17:13:33.215] [info] Stoping angstrong camera ...
+[2026-01-20 17:13:34.790] [info] Stoping mqtt publishers ...
+[2026-01-20 17:13:35.204] [info] Destroy berxel context.
+[2026-01-20 17:13:35.304] [info] Multicamera stopped.
+
+[2026-01-20 17:13:59.420] [info] Reading config from: /home/niic/Programs/AGIInterface/Config/config.ini.
+[2026-01-20 17:13:59.420] [info] Using mqtt to publish.
+[2026-01-20 17:13:59.420] [error] ['Basic'] has no use_ts!
+[2026-01-20 17:13:59.420] [info] Not using cameras timestamp.
+[2026-01-20 17:13:59.420] [error] ['Basic'] has no multi_test!
+[2026-01-20 17:13:59.420] [info] Not in testing mode.
+[2026-01-20 17:13:59.421] [info] Load yaml from: /home/niic/Programs/AGIInterface/Config/calibration.yaml!
+[2026-01-20 17:13:59.421] [error] Camera 'ArmLeftCamera2Grip' pose not found!
+[2026-01-20 17:13:59.421] [error] Camera 'ArmRightCamera2Grip' pose not found!
+[2026-01-20 17:13:59.421] [error] Camera 'BaseFront2Base' pose not found!
+[2026-01-20 17:13:59.421] [info] Loaded camera poses.
+[2026-01-20 17:13:59.421] [info] Get parameters complete.
+[2026-01-20 17:14:15.239] [info] Anstrong cameras open succeed!
+[2026-01-20 17:14:15.239] [info] All cameras opened successfully.
+[2026-01-20 17:14:15.239] [info] Multicamera synchronized started.
+[2026-01-20 17:15:18.348] [info] Stoping angstrong camera ...
+[2026-01-20 17:15:20.008] [info] Stoping mqtt publishers ...
+[2026-01-20 17:15:20.373] [info] Destroy berxel context.
+[2026-01-20 17:15:20.473] [info] Multicamera stopped.
+
+[2026-01-20 17:15:24.277] [info] Reading config from: /home/niic/Programs/AGIInterface/Config/config.ini.
+[2026-01-20 17:15:24.277] [info] Using mqtt to publish.
+[2026-01-20 17:15:24.277] [error] ['Basic'] has no use_ts!
+[2026-01-20 17:15:24.277] [info] Not using cameras timestamp.
+[2026-01-20 17:15:24.277] [error] ['Basic'] has no multi_test!
+[2026-01-20 17:15:24.277] [info] Not in testing mode.
+[2026-01-20 17:15:24.278] [info] Load yaml from: /home/niic/Programs/AGIInterface/Config/calibration.yaml!
+[2026-01-20 17:15:24.278] [error] Camera 'ArmLeftCamera2Grip' pose not found!
+[2026-01-20 17:15:24.278] [error] Camera 'ArmRightCamera2Grip' pose not found!
+[2026-01-20 17:15:24.278] [error] Camera 'BaseFront2Base' pose not found!
+[2026-01-20 17:16:49.408] [info] Reading config from: /home/niic/Programs/AGIInterface/Config/config.ini.
+[2026-01-20 17:16:49.408] [info] Using mqtt to publish.
+[2026-01-20 17:16:49.408] [error] ['Basic'] has no use_ts!
+[2026-01-20 17:16:49.408] [info] Not using cameras timestamp.
+[2026-01-20 17:16:49.408] [error] ['Basic'] has no multi_test!
+[2026-01-20 17:16:49.408] [info] Not in testing mode.
+[2026-01-20 17:16:49.409] [info] Load yaml from: /home/niic/Programs/AGIInterface/Config/calibration.yaml!
+[2026-01-20 17:16:49.409] [error] Camera 'ArmLeftCamera2Grip' pose not found!
+[2026-01-20 17:16:49.409] [error] Camera 'ArmRightCamera2Grip' pose not found!
+[2026-01-20 17:16:49.409] [error] Camera 'BaseFront2Base' pose not found!
+[2026-01-20 17:16:49.409] [info] Loaded camera poses.
+[2026-01-20 17:16:49.409] [info] Get parameters complete.
+[2026-01-20 17:17:09.437] [info] Anstrong cameras open succeed!
+[2026-01-20 17:17:09.437] [info] All cameras opened successfully.
+[2026-01-20 17:17:09.438] [info] Multicamera synchronized started.
+[2026-01-20 17:17:32.131] [info] Stoping angstrong camera ...
+[2026-01-20 17:17:35.085] [info] Stoping mqtt publishers ...
+[2026-01-20 17:17:35.332] [info] Destroy berxel context.
+[2026-01-20 17:17:35.432] [info] Multicamera stopped.
+
+[2026-01-20 20:57:04.365] [info] Reading config from: /home/niic/Programs/AGIInterface/Config/config.ini.
+[2026-01-20 20:57:04.366] [info] Using mqtt to publish.
+[2026-01-20 20:57:04.366] [info] Not using cameras timestamp.
+[2026-01-20 20:57:04.366] [info] Not in testing mode.
+[2026-01-20 20:57:04.367] [info] Load yaml from: /home/niic/Programs/AGIInterface/Config/calibration.yaml!
+[2026-01-20 20:57:04.367] [error] Camera 'ArmLeftCamera2Grip' pose not found!
+[2026-01-20 20:57:04.367] [error] Camera 'ArmRightCamera2Grip' pose not found!
+[2026-01-20 20:57:04.367] [error] Camera 'BaseFront2Base' pose not found!
+[2026-01-20 20:57:04.367] [info] Loaded camera poses.
+[2026-01-20 20:57:04.367] [info] Get parameters complete.
+[2026-01-20 20:57:24.251] [info] Anstrong cameras open succeed!
+[2026-01-20 20:57:24.251] [info] All cameras opened successfully.
+[2026-01-20 20:57:24.252] [info] Multicamera synchronized started.
+[2026-01-20 20:58:01.657] [warning] Caught signal 2, stopping all threads...

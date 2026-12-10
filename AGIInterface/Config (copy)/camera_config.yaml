@@ -1,0 +1,109 @@
+# 相机参数配置
+cameras:
+  eye:
+    id: "192.168.3.179"
+    type: "berxel"
+    enabled: true
+    param_in_file: true
+    send_chassis_depth: false
+    expos_us: 1000
+    expos_gain: 100
+    pointcloud_type: 1  # 0: 无需点云, 1: 普通点云, 2: 彩色点云
+    qos: "best_effort"
+    width: 640  # 可选: "640x400" 或 "1280x800"
+    height: 400
+    fps: 15  # 目标帧率，0 表示使用设备默认
+    
+  chest:
+    id: "192.168.3.199"
+    type: "berxel"
+    enabled: true
+    param_in_file: true
+    send_chassis_depth: false
+    expos_us: 1000
+    expos_gain: 100
+    pointcloud_type: 0  # 0: 无需点云, 1: 普通点云, 2: 彩色点云
+    qos: "best_effort"
+    width: 640  # 可选: "640x400" 或 "1280x800"
+    height: 400
+    fps: 15  # 目标帧率，0 表示使用设备默认
+  
+  Aleft:
+    id: "CV278640007G"
+    type: "orbbec"
+    enabled: true
+    param_in_file: false
+    send_chassis_depth: false
+    expos_us: 0
+    expos_gain: 0
+    pointcloud_type: 0  # 0: 无需点云, 1: 普通点云, 2: 彩色点云
+    qos: "best_effort"
+    width: 640
+    height: 480
+    fps: 30
+
+  Aright:
+    id: "CV278640002F"
+    type: "orbbec"
+    enabled: true
+    param_in_file: false
+    send_chassis_depth: false
+    expos_us: 0
+    expos_gain: 0
+    pointcloud_type: 0  # 0: 无需点云, 1: 普通点云, 2: 彩色点云
+    qos: "best_effort"
+    width: 640
+    height: 480
+    fps: 30
+
+  Bfront:
+    id: "2.4.2"
+    type: "angstrong"
+    enabled: true
+    param_in_file: true
+    send_chassis_depth: true
+    expos_us: 1000
+    expos_gain: 100
+    pointcloud_type: 0  # 0: 无需点云, 1: 普通点云, 2: 彩色点云
+    qos: "best_effort"
+    width: 640
+    height: 480
+
+  Bback:
+    id: "2.3.4"
+    type: "angstrong"
+    enabled: false
+    param_in_file: true
+    send_chassis_depth: false
+    expos_us: 1000
+    expos_gain: 100
+    pointcloud_type: 0  # 0: 无需点云, 1: 普通点云, 2: 彩色点云
+    qos: "best_effort"
+    width: 640
+    height: 480
+
+  Bleft:
+    id: "2.4.5"
+    type: "angstrong"
+    enabled: false
+    param_in_file: true
+    send_chassis_depth: false
+    expos_us: 1000
+    expos_gain: 100
+    pointcloud_type: 0  # 0: 无需点云, 1: 普通点云, 2: 彩色点云
+    qos: "best_effort"
+    width: 640
+    height: 480
+
+  Bright:
+    id: "2.4.4"
+    type: "angstrong"
+    enabled: false
+    param_in_file: true
+    send_chassis_depth: false
+    expos_us: 1000
+    expos_gain: 100
+    pointcloud_type: 0  # 0: 无需点云, 1: 普通点云, 2: 彩色点云
+    qos: "best_effort"
+    width: 640
+    height: 480

@@ -1,0 +1,10 @@
+build*
+third_party
+!build.sh
+!build_BodyControl.sh
+.vscode
+*.zip
+*.so
+*.pdf
+*.user
+logs/

@@ -1,0 +1,8 @@
+[2026-01-29 16:46:32.037] [info] Reading config from: /home/niic/Programs/AGIInterface/Config/config.ini.
+[2026-01-29 16:46:32.038] [info] Load yaml from: /home/niic/Programs/AGIInterface/Config/calibration.yaml!
+[2026-01-29 16:46:32.038] [error] Camera 'ArmLeftCamera2Grip' pose not found!
+[2026-01-29 16:46:32.038] [error] Camera 'ArmRightCamera2Grip' pose not found!
+[2026-01-29 17:04:39.990] [info] Reading config from: /home/niic/Programs/AGIInterface/Config/config.ini.
+[2026-01-29 17:04:39.991] [info] Load yaml from: /home/niic/Programs/AGIInterface/Config/calibration.yaml!
+[2026-01-29 17:04:39.991] [error] Camera 'ArmLeftCamera2Grip' pose not found!
+[2026-01-29 17:04:39.991] [error] Camera 'ArmRightCamera2Grip' pose not found!
