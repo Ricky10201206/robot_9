@@ -1,0 +1,67 @@
+# JointDriver configuration example
+
+robots:
+  - name: "waist"
+    type: "BODY_3"
+    dof: 3
+    use_cartesian: true
+    joints_motor: [0, 1, 2] # index
+    min_joints: [-360, -361, -362] # degree
+    max_joints: [360, 361, 362]    # degree
+    max_velocities: [0.2, 0.2, 0.2]    # rad/s
+    max_accelerations: [5.0, 5.0, 5.0] # rad/s²
+    home_joint: [0.0, 0.0, 0.0] # degree
+    # bus info
+    encoder_resolutions: [17, 17, 19]
+    reduction_ratios: [113, 113, 160]
+    joints_direction: [1, 1, 1]
+    joints_offset: [0.0, 0.0, 0.0] # degree
+    # DH parameters (for Cartesian motion)
+    dh:
+      a: [0, 0.38, 0.35]
+      alpha: [0, 3.14159, 0]
+      d: [0, 0, 0]
+      theta: [0, 0, 0]
+
+  - name: "head"
+    type: "HEAD"
+    dof: 2
+    use_cartesian: false
+    joints_motor: [3, 4]
+    min_joints: [-363, -364] # degree
+    max_joints: [363, 364]   # degree
+    max_velocities: [0.2, 0.2]    # rad/s
+    max_accelerations: [5.0, 5.0] # rad/s²
+    home_joint: [0.0, 0.0] # degree
+    # bus info
+    encoder_resolutions: [18, 18]
+    reduction_ratios: [1, 1]
+    joints_direction: [1, 1]
+    joints_offset: [0.0, 0.0] # degree
+
+communication:
+  type: "sim" # ethercat, can, sim
+
+  ethercat:
+    master_index: 0
+    cycle_time_ns: 4000000 # 250Hz
+    shift_time_ns: 0
+    eni_file: ""
+    rt_priority: 90
+    rt_affinity: 1
+    trajectory_queue_size: 4096
+
+  sim:
+    cycle_time_ns: 4000000 # 250Hz
+    use_cur_joint: true
+    cur_joint: [0.0, 0.0, 0.0, 0.0, 0.0]
+
+  # CAN configuration (if type: can)
+  # can:
+  #   device_index: 0
+  #   can_index: 0
+  #   joint_to_motor:
+  #     0: 0x01
+  #     1: 0x02
+  #     2: 0x03
+
