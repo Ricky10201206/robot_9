@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=自动采集图像
+Comment=数据采集应用程序（带终端输出）
+Exec=gnome-terminal -- /bin/bash -c "/home/niic/Projects/DataCollection/start_auto_collection.sh; exec bash"
+Icon=utilities-terminal
+Terminal=true
+Type=Application
+Categories=Utility;
+Trusted=true
