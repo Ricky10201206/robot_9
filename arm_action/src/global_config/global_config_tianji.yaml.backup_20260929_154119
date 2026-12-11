@@ -1,0 +1,130 @@
+# redis
+redis_host: "127.0.0.1"
+redis_port: 6379
+redis_password: ""
+redis_host_vision: "127.0.0.1"
+redis_port_vision: 6379
+redis_password_vision: ""
+
+#
+robot_ip: "192.168.3.190"
+robot_type: "tianji"
+
+# 末端铲子控制指令
+open_hex: "55 AA 05 01 32 29 00 DC 05 42"      # 电缸伸出 铲子收起
+close_hex: "55 AA 05 01 32 29 00 00 00 61"     # 电缸收回 铲子打开
+clear_err_hex: "55 AA 05 01 32 18 00 01 00 5B" # 清错
+
+# 铲子下发插件：serial=真机串口，ros2=仿真话题
+shovel_grip_backend: "serial"   # serial | ros2
+
+# 臂机器人后端插件：tianji_real=真机，tianji_sim=仿真
+arm_backend: "tianji_real"   # tianji_real | tianji_sim
+sim_shovel_cmd_topic: "/hc/shovel_grip/cmd"
+sim_shovel_state_topic: "/hc/shovel_grip/state"
+sim_shovel_ack_timeout_ms: 2000
+
+# 速度参数
+jointV: 100
+LineV: 50
+jointAv: 4
+LineAv: 500
+
+# 工具辨识参数
+tool_dynPara_left: [0.993122, 18.445234, 100.296370, 69.876881, 0.018177, 0.000000, 0.000000, 0.000287, 0.000000, 0.013274]
+tool_dynPara_right: [0.992615, 32.456013, -102.539993, 66.252065, 0.012226, 0.000000, 0.000000, 0.001000, 0.000000, 0.017718]
+
+# 刚度参数
+tianji_K:
+  - [24, 24, 24, 24, 10, 10, 10]
+  - [11000, 11000, 11000, 440, 440, 440, 30]
+tianji_D:
+  - [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8]
+  - [0.3, 0.3, 0.3, 0.4, 0.4, 0.4, 0.4]
+  
+# 参考角
+shovel_moveL_opt: "[dul][Refjoint][[19.012,-53.4907,-22.7537,-80.8374,25.7482,39.1259,1.99512],[-16.5089,-48.3277,14.4082,-86.0866,-13.7852,43.0858,-14.9211]]"
+adjust_high_moveL_opt: "[dul][Refjoint][[-35.63,-49.86,18.66,-70.79,-11.26,26.72,-0.37],[35.63,-49.86,-18.66,-70.79,17.11,26.72,0.37]]"
+adjust_low_moveL_opt: "[dul][Refjoint][[-25.86,-51.41,-41.29,-61.44,38.25,13.64,-40.8],[26.56,-54.38,37.23,-56.89,-26.78,12.67,37.83]]"
+
+# pos
+preshovel_left_joint_low: [21.81, -40.59, -39.91, -72.3, 29.41, 18.81, 10]
+preshovel_right_joint_low: [-21.81, -40.59, 39.91, -72.3, -29.41, 18.81, -10]
+preshovel_left_joint_mid: [21.81, -40.59, -39.91, -72.3, 29.41, 18.81, 10]
+preshovel_right_joint_mid: [-21.81, -40.59, 39.91, -72.3, -29.41, 18.81, -10]
+preshovel_left_joint_high: [-36.6, -43.91, 25.65, -63.85, -11.72, 16.11, 11.52]
+preshovel_right_joint_high: [36.6, -43.91, -25.65, -63.85, 11.72, 16.11, -11.52]
+preunstack_left_joint: [156.404, -58.8997, -91.043, -118.127, 66.3637, 6.54394, 61.0244]
+preunstack_right_joint: [-162.926, -59.3558, 96.3015, -115.07, -67.9307, 9.81875, -70.9662]
+left_arm_safe_joint: [80.2973, -32.0777, -128.625, -114.042, 27.397, -3.97873, 41.2691]
+right_arm_safe_joint: [-80.2973, -32.0777, 128.625, -114.042, -27.397, 3.97873, -41.2691]
+left_arm_close_joint: [103.316, -81.3791, -97.4039, -143.078, 83.9109, 5.63954, 56.6717]
+right_arm_close_joint: [-103.316, -81.3791, 97.4039, -143.078, -83.9109, 5.63954, -56.6717]
+left_arm_zero_joint: [0, 0, 0, 0, 0, 0, 0] 
+right_arm_zero_joint: [0, 0, 0, 0, 0, 0, 0]
+
+# 铲取动作配置参数
+modify_arm_angle_dis: 10  # 调整手末端角度的距离
+modify_arm_angle: 10  # 调整手末端角度，deg
+modify_arm_angle_roll: [0, 0] #left and right roll modify angle 保证整条线贴合桌面
+
+# 铲箱子调整系数
+box_ratio: 20 # 单位mm 抱紧程度
+up_L: 23 # 5mm  箱子上下调整距离
+up_ratio : 0.7 # 箱子的0.7处伸进去 往下降 铲起
+forward_L: 0 # 单位mm  铲子前后调整距离 负数表示向后
+L1: 50 # 单位mm 抓抱位到预抓位距离
+L2: 100 # 单位mm 过渡点到预抓位距离
+L3: 100 # 单位mm
+
+# 调整步骤参数
+up_offset: 140.0 # 单位mm 粗调下放步骤途径点相对于目标点的高度
+back_offset: 20.0 # 单位mm 粗调下放步骤途径点相对于目标点往自身方向的偏移量
+
+# 放箱子调整参数
+place_open_dis: 40.0 # 单位mm 放箱子时手张开的距离
+
+# 细微调整参数
+tiny_adjust_err: [0.025, 0.02, 2.5]  # x y yaw 均小于这些值则无需细微调整 单位m
+
+# 推箱子步骤调整系数
+up_dist: 100 # 单位mm 抬手步骤手掌往上平移 高于箱子的距离 默认为铲片宽度
+open_dis: 120.0 # 单位mm 抬手步骤左右手需要张开的距离
+back_box_ratio: 0.25 # 比例 抬手步骤最高层解需要往回收手 相对于一个箱子的比例
+up_highest_deg: 40.0 # 单位deg 最高层解抬手步骤 0轴上抬角度
+
+# 拆垛移出距离参数
+sweep_dis: [200, 0, 0]  #200mm  箱子坐标系下移出距离
+Hold_dis: 40  # 50mm  抓抱左右距离
+HoldUp_dis: [0, -50, 0] # 50mm 抓抱后向上移动距离
+sweep_L1: 60  # 100mm 拆垛需要某一个手去铲的离箱子两边的间距参数
+sweep_L2: 120  # + 手缩的更狠  拆垛需要某一个手去铲的离箱子前后的间距参数
+sweep_L3 : 190  # + forward  
+sweep_L4 : 30 #  + 贴紧
+theta: 11  #推箱子旋转角度 degree
+unstack_box_ratio: 0 #  接箱子的手若干点整体偏移
+unstack_modify_arm_angle_dis: 30  # 调整手末端角度的距离
+unstack_modify_arm_angle: 5 # 调整手末端角度，deg
+unstack_modify_arm_angle_roll: [1.0, 1.0] #left and right roll modify angle 保证整条线贴合桌面 // veh 16
+unstack_L1: 50 # 单位mm 抓抱位到预抓位距离 50
+unstack_L2: 100 # 单位mm 过渡点到预抓位距离
+catch_L: 10 # 单位mm 拆垛时手往下接的位置
+unstack_up_ratio : 0.5 # 箱子的0.7处伸进去 往下降 铲起
+bottom_unstack_L1: 45 # 单位mm 底层拆垛时抓抱位到预抓位距离
+
+########################## << 需要修改的示教参数 >> ##########################
+# 铲取动作示教位姿 15车
+left_grasp_pose_teach: [564.261, -2.623, 254.509, 118.225, 86.770, 103.659]  # x,y,z,r,p,y  -25mm
+right_grasp_pose_teach: [557.423, -21.289, 239.155, -153.048, 87.690, -137.117]  # x,y,z,r,p,y
+left_grasp_pose_vision: [551.255,-241.653,-52.189,106.741,88.501,89.591]  # x,y,z,r,p,y 
+right_grasp_pose_vision: [551.048,235.687,-54.154,-77.038,-87.938,-86.689]  # x,y,z,r,p,y 
+teach_box_size: [500, 300, 400]  # 单位mm, 箱子size
+
+
+# 拆垛拨箱动作示教位姿 15车
+left_pushPose_vision: [599.188, -182.338, -55.110, 12.979, 90.000, 0.000]  # x,y,z,r,p,y
+right_pushPose_vision: [598.089, 175.632, -51.926, -167.882, -90.000, 0.000]  # x,y,z,r,p,y
+left_pushPose_teach: [366.023,-114.110,214.060,-179.571,52.946,168.435]  # x,y,z,r,p,y
+right_pushPose_teach: [399.769,139.981,238.341,-178.136,40.470,-167.590]  # x,y,z,r,p,y
+teach_pushbox_size: [440, 340, 215]  # 拨箱子大小 mm
+########################## << end >> ##########################
